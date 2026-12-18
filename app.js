@@ -243,7 +243,7 @@ const remaining = () => tm.end ? tm.end - Date.now() : tm.left || tm.mins * 6000
 
 T.el.innerHTML = `
   <section class="t-pop" id="t-pop" hidden aria-label="Focus timer">
-    <header><img src="assets/logo-128.png" alt="">Focus timer<button type="button" data-t="close" aria-label="Close">×</button></header>
+    <header><img src="assets/logo-128.png" alt="">Focus timer<button type="button" class="t-out" data-t="popout" hidden aria-label="Pop out as floating window" title="Pop out: floats above other tabs and apps">⧉</button><button type="button" data-t="close" aria-label="Close">×</button></header>
     <div class="t-time" id="t-time">25:00</div>
     <div class="t-presets">${[5, 15, 25, 50].map((m) => `<button type="button" data-t="set" data-m="${m}">${m}m</button>`).join('')}</div>
     <div class="t-adj"><button type="button" data-t="adj" data-d="-1" aria-label="One minute less">−1</button><span id="t-mins"></span><button type="button" data-t="adj" data-d="1" aria-label="One minute more">+1</button></div>
@@ -281,13 +281,51 @@ function paint() {
   badge.hidden = !(tm.end || tm.left || tm.done);
   badge.textContent = tm.done ? 'done' : fmt(r);
   document.getElementById('t-ring').style.strokeDashoffset = String(169.6 * (tm.end || tm.left ? r / total : tm.done ? 0 : 1));
+  paintPip();
   document.title = tm.end ? `${fmt(r)} · GDH study hub` : 'GameDevelopHer · Study hub';
 }
-T.el.addEventListener('click', (e) => {
+/* Pop-out: a Document Picture-in-Picture window that stays on top of other tabs and apps.
+   It renders the same `tm` state as the page panel; closing it brings back the page panel. */
+let pip = null;
+const PIP_HTML = `
+  <main class="t-pip">
+    <header><img src="assets/logo-128.png" alt="">Focus timer</header>
+    <div class="t-time" id="t-time"></div>
+    <div class="t-bar"><span id="t-bar"></span></div>
+    <div class="t-main"><button type="button" class="go" data-t="go">Start</button><button type="button" data-t="reset">Reset</button></div>
+  </main>`;
+async function popOut() {
+  const pop = document.getElementById('t-pop');
+  pip = await documentPictureInPicture.requestWindow({ width: 260, height: 230 });
+  const d = pip.document;
+  d.title = 'GDH focus timer';
+  const base = d.createElement('base'); base.href = document.baseURI; d.head.append(base);
+  const css = [...document.styleSheets].map((sh) => [...sh.cssRules].map((r) => r.cssText).join('\n')).join('\n');
+  const style = d.createElement('style'); style.textContent = css; d.head.append(style);
+  d.body.className = 'pip-body';
+  d.body.innerHTML = PIP_HTML;
+  d.body.addEventListener('click', onTimerClick);
+  pip.addEventListener('pagehide', () => { pip = null; pop.hidden = false; paint(); });
+  pop.hidden = true;
+  paint();
+}
+function paintPip() {
+  if (!pip) return;
+  const d = pip.document, r = tm.done ? 0 : remaining(), total = tm.mins * 60000;
+  const time = d.getElementById('t-time');
+  time.textContent = tm.done ? "Time's up!" : fmt(r);
+  time.classList.toggle('is-done', !!tm.done);
+  d.querySelector('[data-t="go"]').textContent = tm.end ? 'Pause' : (tm.left ? 'Resume' : 'Start');
+  d.getElementById('t-bar').style.width = `${100 * (tm.done ? 1 : 1 - r / total)}%`;
+}
+if ('documentPictureInPicture' in window) document.querySelector('[data-t="popout"]').hidden = false;
+
+function onTimerClick(e) {
   const b = e.target.closest('[data-t]'); if (!b) return;
   const pop = document.getElementById('t-pop');
   switch (b.dataset.t) {
-    case 'toggle': pop.hidden = !pop.hidden; break;
+    case 'popout': if (pip) pip.focus(); else popOut(); return;
+    case 'toggle': if (pip) { pip.focus(); return; } pop.hidden = !pop.hidden; break;
     case 'close': pop.hidden = true; break;
     case 'set': tm = { mins: +b.dataset.m, end: 0, left: 0 }; break;
     case 'adj': if (!tm.end) tm = { mins: Math.min(180, Math.max(1, tm.mins + +b.dataset.d)), end: 0, left: 0 }; break;
@@ -300,7 +338,8 @@ T.el.addEventListener('click', (e) => {
       }
   }
   saveT(); paint();
-});
+}
+T.el.addEventListener('click', onTimerClick);
 setInterval(paint, 500);
 paint();
 load();

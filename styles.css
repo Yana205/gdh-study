@@ -143,6 +143,16 @@ pre { margin: 4px 0 0; background: #201a1e; color: #fbe9f3; border-radius: 10px;
 .t-main { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .t-main button { min-height: 40px; border-radius: 10px; font-weight: 700; border: 1px solid var(--line-strong); background: var(--surface); }
 .t-main .go { background: var(--ink); color: #fff; border-color: var(--ink); }
+.t-pop header .t-out { margin-left: auto; font-size: 17px; color: var(--accent); }
+.t-pop header .t-out + button { margin-left: 0; }
+.t-pop header .t-out[hidden] { display: none; }
+/* Pop-out window (Document Picture-in-Picture) */
+.pip-body { margin: 0; background: var(--accent-tint); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.t-pip { padding: 14px; display: grid; gap: 10px; text-align: center; }
+.t-pip header { display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; color: var(--ink); }
+.t-pip header img { width: 22px; height: 27px; }
+.t-bar { height: 8px; border-radius: 999px; background: #fde3f1; overflow: hidden; }
+.t-bar span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--pink), #da6aa6); transition: width .4s linear; }
 
 @media (max-width: 640px) {
   .steps { --date-w: 50px; }
