@@ -50,6 +50,16 @@ async function load() {
   render();
 }
 
+// Homework checklist, kept in this browser only (localStorage), keyed "course:weekId".
+const HW_KEY = 'gdh-hw-done';
+const hwDone = new Set(JSON.parse(localStorage.getItem(HW_KEY) || '[]'));
+const hasHomework = (w, course) => !!(w.homework || SUMS[w.id]?.homework || w.submit || (course === 'extended' && w.hwFolder));
+function hwCheck(w, course) {
+  if (!hasHomework(w, course)) return '';
+  const key = `${course}:${w.id}`;
+  return `<label class="hw-check"><input type="checkbox" data-hw="${esc(key)}" ${hwDone.has(key) ? 'checked' : ''}><span>HW done</span></label>`;
+}
+
 function status(w, nextId) {
   if (w.off) return 'is-off';
   if (w.id === nextId) return 'is-next is-upcoming';
@@ -71,7 +81,7 @@ function card(w, nextId, course) {
   ].filter(Boolean).join('');
 
   const said = s?.homework;
-  const hasHw = w.homework || said || w.submit || (course === 'extended' && w.hwFolder);
+  const hasHw = hasHomework(w, course);
   const bonus = [...(w.bonus || [])];
   const folds = [];
   const pill = (key, cls, label) => `<button type="button" class="pill ${cls}" data-fold="${w.id}-${key}" aria-expanded="false" aria-controls="f-${w.id}-${key}">${label}${icon('caret')}</button>`;
@@ -109,8 +119,9 @@ function card(w, nextId, course) {
 
   const topics = w.topics?.length ? `<ul class="topics">${w.topics.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '';
   const tag = st.includes('is-next') ? '<span class="tag">Up next</span>' : '';
-  return `<li class="step ${st}" data-search="${esc([w.title, w.tutor, ...(w.topics || []), s?.title, ...(s?.key_terms || [])].join(' ').toLowerCase())}">
-    ${dateBlock(w)}<span class="node">${node}</span>
+  const isDone = hwDone.has(`${course}:${w.id}`);
+  return `<li class="step ${st}${isDone ? ' is-hw-done' : ''}" data-search="${esc([w.title, w.tutor, ...(w.topics || []), s?.title, ...(s?.key_terms || [])].join(' ').toLowerCase())}">
+    <div class="when-col">${dateBlock(w)}${hwCheck(w, course)}</div><span class="node">${node}</span>
     <article class="card">
       <div class="card-head">
         <span class="type">${icon(w.recording ? 'play' : 'file')}</span>
@@ -149,6 +160,8 @@ function render() {
   const c = DATA[state.tab];
   const next = c.weeks.find((w) => !w.off && !w.recording && w.date && w.date >= TODAY);
   const recCount = c.weeks.filter((w) => w.recording).length;
+  const hwWeeks = c.weeks.filter((w) => hasHomework(w, state.tab));
+  const hwCount = hwWeeks.filter((w) => hwDone.has(`${state.tab}:${w.id}`)).length;
   let month = '';
   const rows = c.weeks.map((w) => {
     const key = (w.date || '').slice(0, 7);
@@ -159,7 +172,7 @@ function render() {
     return head + card(w, next?.id, state.tab);
   }).join('');
   document.getElementById('panel').innerHTML = `
-    <div class="intro"><span><strong>${esc(c.name)}</strong> · ${esc(c.tagline)} · ${recCount} recordings</span>
+    <div class="intro"><span><strong>${esc(c.name)}</strong> · ${esc(c.tagline)} · ${recCount} recordings · <span class="hw-count" id="hw-count">HW done ${hwCount}/${hwWeeks.length}</span></span>
       ${c.folder ? ext(c.folder, `${icon('folder')}All materials`) : ''}
       ${c.repo ? ext(c.repo, `${icon('branch')}HW repo`) : ''}
       <input class="search" id="q" type="search" placeholder="Find a lesson or topic…" aria-label="Find a lesson" value="${esc(state.q)}"></div>
@@ -209,6 +222,15 @@ document.addEventListener('click', (e) => {
     const text = cp.parentElement.textContent.replace(/Copy(ied)?$/, '').trim();
     navigator.clipboard.writeText(text).then(() => { cp.textContent = 'Copied'; setTimeout(() => (cp.textContent = 'Copy'), 1200); });
   }
+});
+document.addEventListener('change', (e) => {
+  const key = e.target.dataset?.hw;
+  if (!key) return;
+  if (e.target.checked) hwDone.add(key); else hwDone.delete(key);
+  localStorage.setItem(HW_KEY, JSON.stringify([...hwDone]));
+  e.target.closest('.step').classList.toggle('is-hw-done', e.target.checked);
+  const weeks = DATA[state.tab].weeks.filter((w) => hasHomework(w, state.tab));
+  document.getElementById('hw-count').textContent = `HW done ${weeks.filter((w) => hwDone.has(`${state.tab}:${w.id}`)).length}/${weeks.length}`;
 });
 document.addEventListener('input', (e) => { if (e.target.id === 'q') { state.q = e.target.value; filter(); } });
 
