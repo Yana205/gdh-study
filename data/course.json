@@ -1,0 +1,1156 @@
+{
+ "base": {
+  "name": "Base course",
+  "tagline": "Unity & C# · Wednesdays · Lydia and guest tutors",
+  "howto": null,
+  "weeks": [
+   {
+    "id": "L01",
+    "date": "2026-08-19",
+    "title": "Intro",
+    "tutor": "Lydia",
+    "recording": "https://us06web.zoom.us/rec/share/VM6TlArHlRGuiA42IpX93kSzVUo8m8hM8ZPn7xUOw6j5dtdXE1dSQLKwJYRmdRaQ.drbFrp78JK6a6pkN",
+    "folder": "https://drive.google.com/drive/folders/1rqTQgkTQKHgoEfknEgMUMN2Rscj8Yk1W",
+    "files": [
+     {
+      "title": "Introduction (slides)",
+      "url": "https://docs.google.com/presentation/d/19bX5QZKtnE-Nxt9J8n9JaYfZAugrRbyUazEfDoAXGNI/edit"
+     },
+     {
+      "title": "IntroProject_Unity.zip",
+      "url": "https://drive.google.com/file/d/15InZw6TKCfEXmbcYRaC0Z_ksDcFQJmur/view"
+     },
+     {
+      "title": "IntroProject_Build.zip",
+      "url": "https://drive.google.com/file/d/1DqPbH0HAIxQntCYyV85XMNeERQf10H3D/view"
+     }
+    ],
+    "topics": [
+     "Course logistics: Students Portal, code review by email, Discord",
+     "Visual Studio, what C# is, syntax",
+     "Unity / Unity Hub",
+     "Robot-cube class work: variables, methods, parameters, classes",
+     "Pseudo-code a class describing yourself"
+    ],
+    "homework": "Open a folder with your name in 'Students Portal' (Drive), join the Discord server and the class name list. Assignment: write pseudo-code for an Elevator class – which methods? which variables? what happens if I press 3 different floors? Brave option: a UML for the Elevator class.",
+    "submit": "Email the lecturer a link to your project in your Students Portal folder (subject: '[name]: Week x assignment by {Lecturer}'). Describe what each script does and add a comment above every function. Up to 3 assignments may be skipped with advance notice.",
+    "bonus": []
+   },
+   {
+    "id": "L02",
+    "date": "2026-08-26",
+    "title": "Variables / Types, Debugging",
+    "tutor": "Lydia",
+    "recording": "https://us06web.zoom.us/rec/share/3pdOuzZvd9wAVEbylQXUpQ8a0Czy_3KxVSOsCdjGfL0Nx1_2MASshrfYeC6uun4.j3lRTy8SO_Lwn_J_",
+    "folder": "https://drive.google.com/drive/folders/1jjOGQj95CdVVyPuaG2g1FKdgS6Vi4q4T5eF6fGYZGgXro2uYhV-sBo5tY8m66Uy55Bpg9FEn",
+    "files": [
+     {
+      "title": "Variables, Types, Debugging (slides)",
+      "url": "https://docs.google.com/presentation/d/1j8LfpF6SHwIAcHFCCJPR2W1Sr6m0OE8oIrN6EwJTPM0/edit"
+     },
+     {
+      "title": "BuggedProj.zip",
+      "url": "https://drive.google.com/file/d/1iFqJX5uivjhGQIWfpS9xARyfTc0LpTQZ/view"
+     }
+    ],
+    "topics": [
+     "int, float, bool, string; implicit vs explicit conversion",
+     "Declaration vs initialization",
+     "Value types (stack) vs reference types (heap)",
+     "Classes and objects",
+     "Debug.Log"
+    ],
+    "homework": "Download BuggedProj.zip and fix it. Upload a recording of the game working (no console errors, all capsules turned green). Homework levels – Basic: a 'Car' class with brand (string), model (string), year (int); create two Car objects. Advanced: a method that calculates the car's age; compare ages and print the older car; manage a car collection with an array/list.",
+    "submit": null,
+    "bonus": [
+     {
+      "title": "C# docs: var (implicitly typed locals)",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/declarations#implicitly-typed-local-variables"
+     },
+     {
+      "title": "Unity: Debug.Log",
+      "url": "https://docs.unity3d.com/ScriptReference/Debug.Log.html"
+     }
+    ]
+   },
+   {
+    "id": "L03",
+    "date": "2026-09-02",
+    "title": "Toolbox – How To Learn Alone",
+    "tutor": "Shalev",
+    "recording": "https://us06web.zoom.us/rec/share/Ta-UQewo9gBO-D4p9-EqK3iSBYXCuI7ObU63aYA3vd6ggSk08mUY3VnTWUZGR1yh.awW7u-wbG-0NU7Z2",
+    "folder": null,
+    "files": [],
+    "topics": [],
+    "homework": null,
+    "submit": null,
+    "bonus": []
+   },
+   {
+    "id": "L04",
+    "date": "2026-09-09",
+    "title": "Methods, Conditionals",
+    "tutor": "Lydia",
+    "recording": "https://us06web.zoom.us/rec/share/HR52ncWZLjFvTBMmMdO6Q-rUY3j_8O7bAaQYpAAvGZ1gysy8J4L72bOUKfdUTNGN.Tq_FdKsWkHulNx11",
+    "folder": "https://drive.google.com/drive/folders/1dwZ4aqDvtYKl94S2Tc0AMbRhwKlu6rhR",
+    "files": [
+     {
+      "title": "Methods, Conditionals & Operators (slides)",
+      "url": "https://docs.google.com/presentation/d/1mCfOJRqPb1IJ5ZeHLXdkfzXPd3Ge1xgL5SQde4uiA-o/edit"
+     }
+    ],
+    "topics": [
+     "Methods, return types, parameters",
+     "Arithmetic, comparison, logical operators",
+     "Ternary operator",
+     "if / else",
+     "switch"
+    ],
+    "homework": null,
+    "submit": null,
+    "bonus": [
+     {
+      "title": "C# docs: switch",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements#the-switch-statement"
+     },
+     {
+      "title": "C# docs: ?: ternary",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator"
+     },
+     {
+      "title": "C# docs: ?? null-coalescing",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/null-coalescing-operator"
+     }
+    ]
+   },
+   {
+    "id": "L05",
+    "date": "2026-09-16",
+    "title": "Polymorphism + Middle project",
+    "tutor": "Lydia",
+    "recording": "https://us06web.zoom.us/rec/share/QajFEcWMuFJ0EFKl5Wp-lfvFO3dcF5z_s1mTkts-vhO8c1InB6I7udIegBZr43a7.xR4UBtcdpfioRDyT",
+    "folder": "https://drive.google.com/drive/folders/10B-ROjKTRR9srPseMXfygj1LBwuP2IeS",
+    "files": [
+     {
+      "title": "Polymorphism (slides)",
+      "url": "https://docs.google.com/presentation/d/1-b7MfjaC_Jns94DP3tWWFiREULe9-hkQSK3DbGgxN2M/edit"
+     },
+     {
+      "title": "Mid Project Brief",
+      "url": "https://docs.google.com/document/d/1-yj_rIpcoOakQaLhjvvLG92CCkIsNOIgW82hrMjWfsQ/edit"
+     }
+    ],
+    "topics": [
+     "Inheritance",
+     "Abstract and sealed classes",
+     "virtual / override / base",
+     "Polymorphism",
+     "Interfaces"
+    ],
+    "homework": "Mid Course Project kicks off – see the brief in the 21/10 week.",
+    "submit": null,
+    "bonus": [
+     {
+      "title": "C# docs: Polymorphism",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/polymorphism"
+     },
+     {
+      "title": "C# docs: Interfaces",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/interfaces"
+     }
+    ]
+   },
+   {
+    "id": "L06",
+    "date": "2026-09-23",
+    "title": "Git",
+    "tutor": "Sherry",
+    "recording": "https://us06web.zoom.us/rec/share/ij_yxskJ-KCT_0qhnvmR476VH0gXJh6nVYdcxFA3NnsT1wqgv9xACQ2o0DQer2n6.MmFViII2nlMSB4mN",
+    "folder": "https://drive.google.com/drive/folders/1N1F29m3tPArgI9m-R8EwHgGQFPDgmE8h",
+    "files": [
+     {
+      "title": "Git is Lit (slides)",
+      "url": "https://docs.google.com/presentation/d/1pSvWDEYjunOQiMsIXEBGrDROy5-EyK6CxioZOBQ9I1w/edit"
+     },
+     {
+      "title": "Git (slides)",
+      "url": "https://docs.google.com/presentation/d/1POjmZMfydkOzFMFyqUSlDy3IfYMtGlyuEjtt7hWgch8/edit"
+     }
+    ],
+    "topics": [
+     "Why source control",
+     "Branches, commits, merging, conflicts",
+     "push / pull / fetch, pull requests",
+     "Unity .gitignore, GitHub Desktop",
+     "Unity + Git rules: never edit the same scene at once"
+    ],
+    "homework": "Optional: learn the revert command and revert the last change from the live practice. Learn stash: add changes in a new feature, don't commit, switch to main – solve it with stash. Learn GitHub Desktop and upload your previous homework to your profile.",
+    "submit": null,
+    "bonus": [
+     {
+      "title": "Git",
+      "url": "https://git-scm.com/"
+     },
+     {
+      "title": "GitHub Desktop",
+      "url": "https://github.com/apps/desktop"
+     },
+     {
+      "title": "Pro Git book (free)",
+      "url": "https://git-scm.com/book/en/v2"
+     }
+    ]
+   },
+   {
+    "id": "W-0930",
+    "date": "2026-09-30",
+    "title": "No lesson – Sukkot",
+    "off": true
+   },
+   {
+    "id": "W-1007",
+    "date": "2026-10-07",
+    "title": "No lesson",
+    "off": true
+   },
+   {
+    "id": "L07",
+    "date": "2026-10-14",
+    "title": "Toolbox – How To Think Like a Programmer",
+    "tutor": "Shalev",
+    "recording": "https://us06web.zoom.us/rec/share/DryjnEA4ttfqJ4Ox37h6WoaZbyB_RrblzZ5C4vqlJ0Nq5DKyJgXHxXbLdjYzuWa_.79bQBi8nmAbI6q7G",
+    "folder": null,
+    "files": [],
+    "topics": [],
+    "homework": null,
+    "submit": null,
+    "bonus": []
+   },
+   {
+    "id": "L08",
+    "date": "2026-10-21",
+    "title": "Middle project submission",
+    "tutor": "Lydia",
+    "recording": "https://us06web.zoom.us/rec/share/oRBFRv1kUXubxaOf2OGFKx70l89NTo-v8asWOgiqlZDhKgjaJzVcRTd8CYVDgmah.EyLgm14-YlqNx15j",
+    "folder": "https://drive.google.com/drive/folders/1VqvO-9oMFiOkHPyPsSQSy9HG8r3-uyqo",
+    "files": [
+     {
+      "title": "Mid Project Brief",
+      "url": "https://docs.google.com/document/d/1-yj_rIpcoOakQaLhjvvLG92CCkIsNOIgW82hrMjWfsQ/edit"
+     },
+     {
+      "title": "Mid Course Project (slides)",
+      "url": "https://docs.google.com/presentation/d/1RgQ7hbdiNSsLN6VSvd4oeTOSTgX5kzsp6P7Tfnh30Ao/edit"
+     },
+     {
+      "title": "Project groups sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1mY2he4lHjjp98I885VWxldA5A-ijMXJ2S74mvkd5uNk/edit"
+     }
+    ],
+    "topics": [
+     "2D top-down maze or 2D platformer",
+     "Production in games",
+     "Team roles: Game Designer, Level Designer, Developer, Producer",
+     "GDD, references, ClickUp tasks"
+    ],
+    "homework": "Mid Course Project: a 2D top-down maze or 2D platformer (assets from itch.io), teams of 2–3, registered in the groups sheet. Features: start with a random playable character (1 of 3); multiple trap spawn points each spawning a random trap (1 of 3); a button switches character; traps are destroyable; each character has a special ability – design traps that force switching; reaching the end wins. Base code: interface IDamagable { void TakeDamage(int howMuch); void Die(); }. Abstract Trap: abstract void ApplyDamage(IDamagable damagable); LayerMask whatIDamage (optional); implements IDamagable. Abstract PlayableCharacter: implements IDamagable; Movement(); ApplyDamage(IDamagable); int speed; SpecialAbility(); int maxHp; int currentHp. Make 3 traps and 3 characters by inheriting. Bonus: collectable coins – win when all are collected.",
+    "submit": "Deliver: screen recording of winning and of losing; a doc of each member's contribution; a GDD; a ClickUp space with all tasks. Milestones: presentation → GDD → core-loop prototype → full delivery.",
+    "bonus": [
+     {
+      "title": "Production in games (YouTube)",
+      "url": "https://www.youtube.com/watch?v=WUkcz2taCiw"
+     },
+     {
+      "title": "itch.io free game assets",
+      "url": "https://itch.io/game-assets/free"
+     },
+     {
+      "title": "ClickUp",
+      "url": "https://clickup.com/"
+     }
+    ]
+   },
+   {
+    "id": "L09",
+    "date": "2026-10-28",
+    "title": "Middle project submission + Collections & Loops",
+    "tutor": "Lydia",
+    "recording": "https://us06web.zoom.us/rec/share/nqAkv-fOsrQ-o1STmySB71yvFdwookMbpNwSx8hSdTRTr8KoAt_K2eM1k3jZbw6w.tJJ5gCv1L1zY4nO9",
+    "folder": "https://drive.google.com/drive/folders/1VqvO-9oMFiOkHPyPsSQSy9HG8r3-uyqo",
+    "files": [],
+    "topics": [
+     "Collections",
+     "Loops (iteration statements)"
+    ],
+    "homework": null,
+    "submit": null,
+    "bonus": [
+     {
+      "title": "C# docs: Iteration statements",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements"
+     },
+     {
+      "title": "C# docs: Collections",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/collections"
+     }
+    ]
+   },
+   {
+    "id": "L10",
+    "date": "2026-11-04",
+    "title": "Animator",
+    "tutor": "Lyddar",
+    "recording": "https://us06web.zoom.us/rec/share/bbBa2zvdiVccMJnVZLMYisOZXTRGlkMNjvUJtH6yZrmXKW8JjMC7gzJ6-4DAGyJr.zoQ4aeLqdhKPHjpq",
+    "folder": "https://drive.google.com/drive/folders/1VkARpNsRYSCRQHBHbD5VKLLUmhEwh08F",
+    "files": [
+     {
+      "title": "Animation in Unity (slides)",
+      "url": "https://docs.google.com/presentation/d/1HOyXD1KMQQQf9pq-wqhjump5lkcOwRn6oGGb86ZKMgc/edit"
+     },
+     {
+      "title": "IK in Unity (slides)",
+      "url": "https://docs.google.com/presentation/d/1aWoYkhVzbBMm6-P9RUQiiJIHTY1DNo_7AVgldJI5Q_A/edit"
+     },
+     {
+      "title": "Assets folder",
+      "url": "https://drive.google.com/drive/folders/1JeFMc2PlL5TED8rFVIQnHHTzyXfyXDsA"
+     }
+    ],
+    "topics": [
+     "Importing pixel-art sprite sheets, slicing",
+     "Animator Controller state machines",
+     "Animation window, keyframes, flip-book",
+     "Transitions, exit time, bool parameters",
+     "Driving parameters from C#, flipping via localScale"
+    ],
+    "homework": "Add to your game: a jump animation (better split into Jump, Fall, Land); damage and/or death animation; a 'floating' animation for collectables; spike and trap animations as needed. Advanced: more background animation; a 'bored' animation that plays randomly when the player idles a long time.",
+    "submit": null,
+    "bonus": [
+     {
+      "title": "2D Animation tutorial (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hkaysu1Z-N8"
+     },
+     {
+      "title": "OpenGameArt",
+      "url": "https://www.opengameart.org"
+     },
+     {
+      "title": "Mixamo (3D animations)",
+      "url": "https://www.mixamo.com"
+     }
+    ]
+   },
+   {
+    "id": "L11",
+    "date": "2026-11-11",
+    "title": "UI + Mobile inputs + Mobile project",
+    "tutor": "Lydia",
+    "recording": "https://us06web.zoom.us/rec/share/6yyE9bh56GRnnvs0o0BlbgX0TH7xYFFUOK7XZ3ur1dllC71g7fExQqhYlZYO-iw.oVglV1ccKw35ClYO",
+    "folder": "https://drive.google.com/drive/folders/16ySx_9KN3lHiCgYGdcO3Uc87pDP5siT1",
+    "files": [
+     {
+      "title": "Mobile Project Brief",
+      "url": "https://docs.google.com/document/d/19qKPyScHtzYoCidXrnk2J2fMu6eswfFM--rmczeEot8/edit"
+     },
+     {
+      "title": "Mobile Project Groups",
+      "url": "https://docs.google.com/spreadsheets/d/1jLX-fL9-I7cA9-FnxoN3sorAjfkhiiSWmFGCrZ8uPlI/edit"
+     },
+     {
+      "title": "Submissions folder (הגשות)",
+      "url": "https://drive.google.com/drive/folders/1ucreluB6lWYpSmym4-_XylGhiPh5xSKx"
+     }
+    ],
+    "topics": [
+     "Unity UI",
+     "Mobile inputs",
+     "Mobile project brief and roles"
+    ],
+    "homework": "Mobile Project – must haves: concept synopsis; GDD + slide show (references, elevator pitch, vision, core mechanics, gameplay loop); groups (solo needs approval); 3 unique levels or endless; 3 unique mechanics or one complex mechanic; juice, feedback, animations, VFX & polish; sounds, SFX, background audio; menu; pop-ups and other UI; responsive to landscape and portrait.",
+    "submit": "Deliver: an APK build; a screen recording (winning, losing, unlocking a level…); a doc of each member's contribution; GDD/HLD for the upcoming sprint; ClickUp space; a polished presentation. Upload to the 'הגשות' folder. Due with the 06/01 'Mobile submission' week.",
+    "bonus": [
+     {
+      "title": "Unity Manual: UI (uGUI)",
+      "url": "https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/index.html"
+     },
+     {
+      "title": "Unity: Input System",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/index.html"
+     }
+    ]
+   },
+   {
+    "id": "L12",
+    "date": "2026-11-18",
+    "title": "Task / async · Json, save files, PlayerPrefs, ScriptableObjects",
+    "tutor": "Lydia",
+    "recording": "https://us06web.zoom.us/rec/share/xmfQCdez07S-Gt89lLzTOGVbpgBNGZ12rgEo6ybZwJ4KnjXPxDQRSwiBmu0aGDlP.EeP13c_9oLwkBfCT",
+    "folder": null,
+    "files": [],
+    "topics": [],
+    "homework": null,
+    "submit": null,
+    "bonus": [
+     {
+      "title": "Unity: ScriptableObject",
+      "url": "https://docs.unity3d.com/Manual/class-ScriptableObject.html"
+     },
+     {
+      "title": "Unity: PlayerPrefs",
+      "url": "https://docs.unity3d.com/ScriptReference/PlayerPrefs.html"
+     },
+     {
+      "title": "Unity: JsonUtility",
+      "url": "https://docs.unity3d.com/ScriptReference/JsonUtility.html"
+     }
+    ]
+   },
+   {
+    "id": "L13",
+    "date": "2026-11-25",
+    "title": "Toolbox – OOP thinking / ScriptableObjects",
+    "tutor": "Shalev",
+    "recording": "https://us06web.zoom.us/rec/share/1wdv172CngHksVpFGI2E8oTPc3V-3x4Sc_1ft66oZPDbHN6OTZFnBtjiSldJZMcm.9elfMqRma5k9mdEy",
+    "folder": null,
+    "files": [],
+    "topics": [],
+    "homework": null,
+    "submit": null,
+    "bonus": []
+   },
+   {
+    "id": "L14",
+    "date": "2026-12-02",
+    "title": "Toolbox – DOTween",
+    "tutor": "Shalev",
+    "recording": "https://us06web.zoom.us/rec/share/Ci7bwb9PmndM8dczBbftG-_468DCFuuxhPM84GaQrP4kDHaTmmqOvj6U6EYTUAzf.g51ci2DGcMsp8ibB",
+    "folder": "https://drive.google.com/drive/folders/1wLR5Ier5bk2H5SWBgaRjeqUPjcAVlZZH",
+    "files": [
+     {
+      "title": "DoTween (slides)",
+      "url": "https://docs.google.com/presentation/d/1q-7YPWKGK3-i2ZxXLj2zxGaSCSdiSIOXGruD37MS2XE/edit"
+     }
+    ],
+    "topics": [
+     "What a tweening engine is",
+     "Installing DOTween",
+     "Creating and chaining tweens",
+     "Easing and OnComplete"
+    ],
+    "homework": null,
+    "submit": null,
+    "bonus": [
+     {
+      "title": "DOTween documentation",
+      "url": "https://dotween.demigiant.com/documentation.php"
+     },
+     {
+      "title": "DOTween tutorial (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Y8cv-rF5j6c"
+     }
+    ]
+   },
+   {
+    "id": "W-1209",
+    "date": "2026-12-09",
+    "title": "No lesson – Hanukkah",
+    "off": true
+   },
+   {
+    "id": "L15",
+    "date": "2026-12-16",
+    "title": "VFX, Particles",
+    "tutor": "Shahar",
+    "recording": "https://us06web.zoom.us/rec/share/AeEygKW4e6WIKqHHwLEnAsmpfM1pCOVgi6fL3KbI9v_MBE-1hqj4-YZm5wI_ZUQB.MsFjFpKclrIsh8fI",
+    "folder": "https://drive.google.com/drive/folders/1UOsoS-2J6KKkxpb4i08DjhXEvCypHYCv",
+    "files": [
+     {
+      "title": "Particles & Juice (slides)",
+      "url": "https://docs.google.com/presentation/d/1wCB0I0J7iiZ651jcFj01g7KkZTu-HrOg7KVBpCSpJYg/edit"
+     },
+     {
+      "title": "ParticleLesson.zip",
+      "url": "https://drive.google.com/file/d/1XvMEh0ObnvFVhStp3boTG00sJmJQBlC-/view"
+     }
+    ],
+    "topics": [
+     "Juice: instant feedback, weight & feel",
+     "Environmental vs active effects",
+     "When to add effects",
+     "Particle system cookbook: snow, fireflies, shards, coins"
+    ],
+    "homework": "Choose 2 of 4: (1) an environmental particle in your scene (snow, rain, fireflies, leaves); (2) a particle when an object is picked up or destroyed (stone shards, coin sparks, an enemy falling apart); (3) a particle from an interaction of your choice (hit, opened chest, dust from the player's feet); (4) a particle of your choice not on the list. 'Design' = build it as in class; 'implement' = code the gameplay moment that spawns it. Reusing earlier homework (Roll a Ball, the animation project) is recommended.",
+    "submit": null,
+    "bonus": [
+     {
+      "title": "Unity Manual: Particle System",
+      "url": "https://docs.unity3d.com/Manual/ParticleSystems.html"
+     },
+     {
+      "title": "Juice it or lose it (GDC talk)",
+      "url": "https://www.youtube.com/watch?v=Fy0aCDmgnxg"
+     }
+    ]
+   },
+   {
+    "id": "W-1223",
+    "date": "2026-12-23",
+    "title": "Events",
+    "tutor": "Lydia",
+    "upcoming": true
+   },
+   {
+    "id": "W-1230",
+    "date": "2026-12-30",
+    "title": "Post processing + Lighting",
+    "tutor": "Lyddar",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1NX3hq5i20WepESJgJzH1hS8X_i0UewUO",
+    "files": [
+     {
+      "title": "Post Processing (slides)",
+      "url": "https://docs.google.com/presentation/d/10uWVLKsYbGdYp_ap9zC0LEW8j29BGEY9eEXih-fPOjs/edit"
+     },
+     {
+      "title": "Shaders & Post Processing (slides)",
+      "url": "https://docs.google.com/presentation/d/1Evz-ucIVXydCDtKgRX89FwfTyF1b6ZXnvb249ilvmZA/edit"
+     }
+    ],
+    "homework": "Level up your project – add these effects to your game. Extra spice: turn effects on/off or switch profiles depending on what the player is doing."
+   },
+   {
+    "id": "W-0106",
+    "date": "2027-01-06",
+    "title": "Mobile submission + Final project",
+    "tutor": "Lydia",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/16ySx_9KN3lHiCgYGdcO3Uc87pDP5siT1"
+   },
+   {
+    "id": "W-0113",
+    "date": "2027-01-13",
+    "title": "Design Patterns",
+    "tutor": "Lydia",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1wWeEi6_ygUg6qsNdihVPrZY2i1FGT7a2",
+    "files": [
+     {
+      "title": "Design Patterns (slides)",
+      "url": "https://docs.google.com/presentation/d/10hsO2a-Zgp1Mt2TWnnwdhYYESgW-1H8kQ_sJgvGNoRA/edit"
+     }
+    ],
+    "bonus": [
+     {
+      "title": "Refactoring Guru – design patterns",
+      "url": "https://refactoring.guru/design-patterns"
+     },
+     {
+      "title": "Game Programming Patterns (free book)",
+      "url": "https://gameprogrammingpatterns.com/contents.html"
+     }
+    ]
+   },
+   {
+    "id": "W-0120",
+    "date": "2027-01-20",
+    "title": "Editor Tools",
+    "tutor": "Lyddar",
+    "upcoming": true
+   },
+   {
+    "id": "W-0127",
+    "date": "2027-01-27",
+    "title": "Guest Lecture",
+    "upcoming": true
+   },
+   {
+    "id": "W-0203",
+    "date": "2027-02-03",
+    "title": "Production Ready Code",
+    "tutor": "Shalev",
+    "upcoming": true
+   },
+   {
+    "id": "W-0210",
+    "date": "2027-02-10",
+    "title": "מעגל הקסם",
+    "tutor": "אלון כרמי",
+    "upcoming": true
+   },
+   {
+    "id": "W-0217",
+    "date": "2027-02-17",
+    "title": "נרטיב דזיין",
+    "tutor": "אלון כרמי",
+    "upcoming": true
+   },
+   {
+    "id": "W-0224",
+    "date": "2027-02-24",
+    "title": "Guest Lecture",
+    "upcoming": true
+   },
+   {
+    "id": "W-0303",
+    "date": "2027-03-03",
+    "title": "Guest Lecture",
+    "upcoming": true
+   },
+   {
+    "id": "W-0310",
+    "date": "2027-03-10",
+    "title": "Final project submission at Unity",
+    "tutor": "Lydia",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1-Xm-lwfLTMElwMbfEfFOZlL5OXQA6l35",
+    "files": [
+     {
+      "title": "Final Project Brief & Deadlines",
+      "url": "https://docs.google.com/document/d/1dqZt6KNBVLjEU0Uhuhfn1LXo9NsUaf7_L244vDPMudY/edit"
+     },
+     {
+      "title": "GDD, Publishing & Final Project (slides)",
+      "url": "https://docs.google.com/presentation/d/1zbFuvTcBnsACrx2I628vBvcaACesXCNU2A7DDKa6sf0/edit"
+     },
+     {
+      "title": "GDD template",
+      "url": "https://drive.google.com/file/d/1WnpdOdFWj-JolmOllYBEuFj3pzq_qJLR/view"
+     },
+     {
+      "title": "GDD examples",
+      "url": "https://drive.google.com/drive/folders/1EUYXVyb-VAlg-pNB2K9T1U_yyLP3tcqL"
+     },
+     {
+      "title": "Final Project Groups",
+      "url": "https://docs.google.com/spreadsheets/d/1Uu2Ngo5JCs7os-VgL_A3Er51LxcaC-cgYtTNUBfuyTI/edit"
+     }
+    ],
+    "homework": "Final Course Project – must haves: a Git repo; slide show (references, elevator pitch, vision, core mechanics, gameplay loop); juice & polish (sounds, VFX, SFX, animations); a ready-to-play build. Roles: Game Designer, Level Designer, Developer, Producer (update in the groups sheet); use ClickUp. Deliver a polished presentation and a game build. Showcase at the Unity offices in TLV."
+   }
+  ]
+ },
+ "extended": {
+  "name": "Extended course",
+  "tagline": "Principles of Programming · C# & Unity · Emil",
+  "folder": "https://drive.google.com/drive/folders/1BWbJLjV9haHOsOOtjoi7rCbFxkjSDXlu",
+  "repo": "https://github.com/EmilLager/DevelopHer_ExtendedCourse",
+  "howto": {
+   "steps": [
+    {
+     "text": "Clone the course repo once",
+     "code": "git clone https://github.com/EmilLager/DevelopHer_ExtendedCourse.git\ncd DevelopHer_ExtendedCourse"
+    },
+    {
+     "text": "Work on your own branch – never push to main",
+     "code": "git checkout -b firstname_lastname"
+    },
+    {
+     "text": "Each week: get the latest and go back to your branch",
+     "code": "git checkout main && git pull\ngit checkout firstname_lastname\ngit merge main"
+    },
+    {
+     "text": "One folder per assignment with only the relevant .cs files (e.g. HW02_Methods/)",
+     "code": null
+    },
+    {
+     "text": "For 'explain' questions add one answers file (.txt / .docx)",
+     "code": null
+    },
+    {
+     "text": "Commit and push your branch – pushing is the submission",
+     "code": "git add .\ngit commit -m \"Add HW02 solution\"\ngit push -u origin firstname_lastname"
+    }
+   ],
+   "rules": [
+    "Course policy: no AI use for the extended course homework.",
+    "The precourse assignment is submitted twice: once, then again after review."
+   ],
+   "resources": [
+    {
+     "title": "Pro Git book – branching basics",
+     "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging"
+    },
+    {
+     "title": "GitHub Desktop (no terminal needed)",
+     "url": "https://github.com/apps/desktop"
+    },
+    {
+     "title": "GitHub Docs: about Git",
+     "url": "https://docs.github.com/en/get-started/using-git/about-git"
+    },
+    {
+     "title": "Microsoft C# docs",
+     "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+    },
+    {
+     "title": "Unity Manual",
+     "url": "https://docs.unity3d.com/Manual/index.html"
+    }
+   ]
+  },
+  "weeks": [
+   {
+    "id": "X00",
+    "title": "Precourse – home exercise",
+    "folder": "https://drive.google.com/drive/folders/1q0ISrsWjhfYJa5f6vPVSqaEy9qMkEnzC",
+    "hwFolder": "Assignment_{task number}/",
+    "files": [
+     {
+      "title": "Assignment (doc)",
+      "url": "https://docs.google.com/document/d/1MB2k-KHbyPpsJHQ6u7E4HUtVnfskTbAcSGMlnALMrUE/edit"
+     },
+     {
+      "title": "First Steps (slides)",
+      "url": "https://docs.google.com/presentation/d/1ejQjxFT4qVHMeTZORIVUZkBwdvwlEeT3wh3_psfxuCU/edit"
+     },
+     {
+      "title": "Variables (slides)",
+      "url": "https://docs.google.com/presentation/d/1ddjeIt9OHLrmeXsXGk23YQLoYkLuXANOB59VzotV2uE/edit"
+     },
+     {
+      "title": "First Steps (video)",
+      "url": "https://drive.google.com/file/d/1i1M-o9Djm6vSqclN0u55B0guv9iMxngd/view"
+     }
+    ],
+    "topics": [
+     "IDE setup (Visual Studio / Rider)",
+     "Main, namespaces",
+     "Variables & ReadLine",
+     "Arithmetic & casting",
+     "if / for / scopes, logical operators"
+    ],
+    "homework": "First steps: print \"hello world\"; explain Main, namespaces and the missing-semicolon error. Variables: ask the user's name and print it. Arithmetic & casting: explain WriteLine outputs; why int→float is implicit but not the reverse; with intNumber=17, floatNumber=5, secondIntNumber=5 print the 5 division/cast variants and explain each. If/for/scopes: explain 'if' with 3 game examples; truth tables for 4 conditions; explain the non-compiling code; add two user numbers then loop 10 times (negate, /2 to float, ×5) and print; classify a triangle from 3 sides (equilateral / isosceles / scalene).",
+    "bonus": [
+     {
+      "title": "Visual Studio Community",
+      "url": "https://visualstudio.microsoft.com/free-developer-offers/"
+     },
+     {
+      "title": "JetBrains Rider",
+      "url": "https://www.jetbrains.com/rider/"
+     },
+     {
+      "title": "W3Schools C# variables",
+      "url": "https://www.w3schools.com/cs/cs_variables.php"
+     },
+     {
+      "title": "C# arithmetic operators",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators"
+     },
+     {
+      "title": "Type conversion (Programiz)",
+      "url": "https://www.programiz.com/csharp-programming/type-conversion"
+     },
+     {
+      "title": "Logical operators",
+      "url": "https://stuartspixelgames.com/2020/08/13/what-are-logical-operators-c/"
+     }
+    ],
+    "when": "Before the course"
+   },
+   {
+    "id": "X01",
+    "title": "Lists & loops (intro)",
+    "folder": "https://drive.google.com/drive/folders/1fL1B1hG-cqPt5SG65HLprT45vgU7Gk3s",
+    "hwFolder": "HW01_Intro/",
+    "files": [
+     {
+      "title": "Lesson #1 – intro (pptx)",
+      "url": "https://drive.google.com/file/d/15COQ9ULE1y7KT3RI3q1HHtiORzfS6JuV/view"
+     },
+     {
+      "title": "homeworkTemplate.cs",
+      "url": "https://drive.google.com/file/d/1SQJJiObDSavVBzkEKpGMibkLpMfJcv-f/view"
+     },
+     {
+      "title": "Precourse solution",
+      "url": "https://drive.google.com/drive/folders/1mVafUMY2j7LhUMa65A1B9Hb2IV5OB4I1"
+     }
+    ],
+    "topics": [
+     "Course intro",
+     "Lists & loops"
+    ],
+    "homework": null,
+    "bonus": [
+     {
+      "title": "C# docs: List<T>",
+      "url": "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1"
+     }
+    ],
+    "when": "Before 22/11"
+   },
+   {
+    "id": "E1",
+    "title": "Methods & code quality – Mario Pizza",
+    "folder": "https://drive.google.com/drive/folders/1B9NjcgVisFJP-u6VO0dzb_nApfp0aI_k",
+    "hwFolder": "HW02_Methods/",
+    "files": [
+     {
+      "title": "Methods (slides)",
+      "url": "https://docs.google.com/presentation/d/1SWK4Dko0csYm0xRpiupahbIojeFhCRm_JNtHngCcFsQ/edit"
+     },
+     {
+      "title": "Exercise + homework (slides)",
+      "url": "https://docs.google.com/presentation/d/1cgi8h3-LHngG64-V7LESzg3jBbfW5fAs3MwGnSap2r0/edit"
+     },
+     {
+      "title": "Solutions (.cs)",
+      "url": "https://drive.google.com/drive/folders/1eCjwG_ELaCS3K_VLUhBTO7iVjfs1b68z"
+     }
+    ],
+    "topics": [
+     "Params & return values",
+     "DRY – extract shared logic",
+     "Comments → functions",
+     "List<string>, List<List<string>>"
+    ],
+    "homework": "Mario Pizza – one file; Main is a menu that picks which task to run; reuse logic with methods. Steps: a pizza with mushrooms, peach, goombas; customer can remove and add any topping; an order with any number of pizzas (list of lists of string); Gamer Sunday: accept only orders of 5+; enter toppings as one comma-separated line per pizza; always add goomba sauce with two print methods (customer view hides it, internal view shows it); random price 10–20 per topping and print the order price; for multi-pizza orders send half the pizzas while the customer sees a normal order. BONUS: kart-race simulation – Car (speed, drift power, boost speed, boost cooldown), Track (length, evenly spaced turns), while-loop ticks, random fall-off at turns, first to finish wins.",
+    "bonus": [
+     {
+      "title": "C# docs: Methods",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/methods"
+     }
+    ],
+    "date": "2026-11-22",
+    "recording": "https://us06web.zoom.us/rec/share/VE9jm26x1RN51_Q4-aPIPNNSRxiRlenA0FyeKJFdsYZXPDZK8jUfAMxJunPtmYv_.JqCbM28lcRzOyQ1D"
+   },
+   {
+    "id": "E2",
+    "title": "Classes, scope & encapsulation",
+    "folder": "https://drive.google.com/drive/folders/1UVbA0Pf9kC7mF51nCRMC_A25sl94Zy3L",
+    "hwFolder": "HW03_Classes/",
+    "files": [
+     {
+      "title": "Classes part 1 (slides)",
+      "url": "https://docs.google.com/presentation/d/1teXhBAS45xOJYCsVnNqzHYZa_lGOOfnlmkYDykEmNk8/edit"
+     },
+     {
+      "title": "MarioPizza main-class template",
+      "url": "https://drive.google.com/drive/folders/1gHjsqebwa89u8pleQaua2UUqV3UhxdWd"
+     },
+     {
+      "title": "MarioPizza solution",
+      "url": "https://drive.google.com/drive/folders/1eBQFyV-klco4CFQhBFmqh6lK4prKIotu"
+     }
+    ],
+    "topics": [
+     "Declaration, instantiation, usage",
+     "Constructors, defaults, null",
+     "Static vs instance",
+     "Access modifiers",
+     "Properties & backing fields"
+    ],
+    "homework": "Redo the Pizza exercise with classes: Order (add/remove pizzas, different prints – price/no price, goomba/no goomba, gamer sunday), Pizza (add/remove topping, per-pizza price), Topping (name and price).",
+    "bonus": [
+     {
+      "title": "C# docs: Classes",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes"
+     },
+     {
+      "title": "C# docs: Properties",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties"
+     }
+    ],
+    "date": "2026-11-29",
+    "recording": "https://us06web.zoom.us/rec/share/mf0uKNhDfII_4hUQukaF8R_luOjM_QTgasafIDtHABEUyDtV4BDeEWvaUJwy8CVj.NLEFtNTorfaMMvOo"
+   },
+   {
+    "id": "E3",
+    "title": "Git basics + inheritance & interfaces",
+    "folder": "https://drive.google.com/drive/folders/1Yj4CyoE_D6JtqXSJ4CYbUFUX92UARGmK",
+    "hwFolder": "HW03_Classes/",
+    "files": [
+     {
+      "title": "Inheritance and interfaces (slides)",
+      "url": "https://docs.google.com/presentation/d/1mrAmABArUgqo1zpmC77rtMz14zy5AG_qpZPU7SsPpB0/edit"
+     },
+     {
+      "title": "Version Control (pptx)",
+      "url": "https://drive.google.com/file/d/1z3gfZR-JFAAqAXl4b0jpajBunZvN7TDt/view"
+     },
+     {
+      "title": "Git videos",
+      "url": "https://drive.google.com/drive/folders/1YBA6J6Sir4-9roLpOfw8Q7nA93fZ61r9"
+     }
+    ],
+    "topics": [
+     "Base/derived, protected",
+     "virtual / override / base",
+     "Abstract classes",
+     "Interfaces (IDamageable)",
+     "DRY, single responsibility, open-closed"
+    ],
+    "homework": "Dungeon Crawler: add Treasure Room (gives shields or XP) and Training Room (increases power). Add 3 monsters (state resets on death): Rage (damage +X after each attack), Shielded (starts with X shields), Elite (comes back X times, like boss phases). A shield absorbs one attack.",
+    "bonus": [
+     {
+      "title": "C# docs: Inheritance",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance"
+     }
+    ],
+    "date": "2026-12-09",
+    "recording": "https://us06web.zoom.us/rec/share/QaGrGE5lNJlBWFWvqchpO91R_P3A92hJpmjI024T2mEz02vmOMxTbMJ95q3jRcj1.T8NUpnbxhdZJtLfR"
+   },
+   {
+    "id": "E4",
+    "date": "2026-12-13",
+    "title": "Hello Unity – MonoBehaviour lifecycle & Observer intro",
+    "folder": "https://drive.google.com/drive/folders/1QQeHfKe1Ro36bF4NBLAVcM0UDhhEcDKh",
+    "recording": "https://us06web.zoom.us/rec/share/dEi_5y6xvQ4Vs30yXthjXEmrBlWc-YYblyPT_1ciOy26pfojijZWnlmNiyAjQ9Aw.Q5iclFOJuX60yeUg",
+    "files": [
+     {
+      "title": "Hello Unity (slides)",
+      "url": "https://docs.google.com/presentation/d/1oJ67XxGGIuDx8L3E4u8Xy6-KHCkRgzAQ-FMk-QN0yVQ/edit"
+     }
+    ],
+    "topics": [
+     "MVP/POC-first planning",
+     "Pure C# classes inside Unity",
+     "When to inherit MonoBehaviour",
+     "Order of execution (Awake/Start/Update)",
+     "UI Button OnClick"
+    ],
+    "homework": "Class exercise: a script that increments and logs a counter when its Button is clicked. Put it on a second button so each has its own counter, then add one counter shared by both (instance vs class level).",
+    "bonus": [
+     {
+      "title": "Unity: Order of execution",
+      "url": "https://docs.unity3d.com/Manual/execution-order.html"
+     }
+    ],
+    "hwFolder": "HW03_Classes/"
+   },
+   {
+    "id": "X04",
+    "title": "Classes 2 – properties & accessors",
+    "folder": "https://drive.google.com/drive/folders/1iDaSwseMjtfvxrCfkJlZzt_LD_1AH695",
+    "hwFolder": "HW04_DungeonCrawler/",
+    "files": [
+     {
+      "title": "Classes 2 (slides)",
+      "url": "https://docs.google.com/presentation/d/1dzVDuKL4JQRSNzNrI5Ld5cypno1dqe3xbDROmeqATL0/edit"
+     },
+     {
+      "title": "Pizza with classes – solution",
+      "url": "https://drive.google.com/drive/folders/1Glak_59HS40EbUZ7TSdEz3biy_8Sq29T"
+     }
+    ],
+    "topics": [
+     "public get / private set",
+     "Expression-bodied members, IReadOnlyList",
+     "Arrays & 2D arrays",
+     "ToString override",
+     "Grid exercise"
+    ],
+    "homework": "Very Basic Dungeon Crawler. Part 1: Player (level, hp, power); a corridor List<Room>, each Room has entry text and a Monster (hp, power); fights alternate (player first) until hp ≤ 0; monster dies → player levels up and moves on; player dies → restart with monsters reset but level kept; hp regenerates after each fight; win = clear all rooms, lose = 10 restarts. Part 2: the dungeon becomes a 2D matrix; show [row,col] and allow valid up/down/left/right moves; cleared rooms don't re-fight; on death reset to [0,0]; win at bottom-right. Part 3: monsters give XP instead of instant level-ups.",
+    "bonus": [
+     {
+      "title": "C# docs: Multidimensional arrays",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays#multidimensional-arrays"
+     }
+    ],
+    "upcoming": true
+   },
+   {
+    "id": "U-patterns",
+    "title": "Code quality & intro to design patterns",
+    "folder": "https://drive.google.com/drive/folders/1p2cErY3GYW1VbOvVBEQZe0TkkD_Sv-NQ",
+    "files": [
+     {
+      "title": "Code Quality & design patterns (slides)",
+      "url": "https://docs.google.com/presentation/d/1LnzROQW7IarV9U5zMIfCWAlSVtJ2Lknsgvc-nErHEys/edit"
+     }
+    ],
+    "topics": [
+     "SOLID",
+     "Coupling & cohesion",
+     "Pattern categories",
+     "Composite & Singleton",
+     "Anti-patterns, over-engineering"
+    ],
+    "homework": "Think how to design a 2.5D game: click-to-move character; attack by clicking an enemy or a UI button; opening a menu pauses everything until closed; scales to any number of enemies; adding/removing a button needs no code change. Use state, observer and command patterns + SOLID.",
+    "bonus": [
+     {
+      "title": "refactoring.guru",
+      "url": "https://refactoring.guru/design-patterns"
+     },
+     {
+      "title": "Game Programming Patterns",
+      "url": "https://gameprogrammingpatterns.com/contents.html"
+     }
+    ],
+    "upcoming": true
+   },
+   {
+    "id": "U-debug",
+    "title": "Unity event loop & debugging",
+    "folder": "https://drive.google.com/drive/folders/1s8fwEZZ2Gx2wMeMBmxYLw9O12m7RekPF",
+    "files": [
+     {
+      "title": "Debugging (slides)",
+      "url": "https://docs.google.com/presentation/d/13tSBKwTfgR5hlbP9fTXsYFyafQo0I6i2jxwH9KIGQjo/edit"
+     }
+    ],
+    "topics": [
+     "Breakpoints, attaching the debugger",
+     "Call stack & variables",
+     "Step over / into / out",
+     "Immediate window",
+     "Break on exceptions"
+    ],
+    "homework": "Check out branch gamedevelopher/debugging/exercise of the TicTacToe project and fix the root causes: the board isn't printed when length ≠ width; the game sometimes ends after placing a mark; an exception and no game-over window when the game really ends.",
+    "bonus": [
+     {
+      "title": "Unity: Debugging C# code",
+      "url": "https://docs.unity3d.com/Manual/managed-code-debugging.html"
+     }
+    ],
+    "upcoming": true
+   },
+   {
+    "id": "X11",
+    "title": "Sync / Async",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/19s2UL1daGCRn5F2cLbckCibI0nXHkCP2",
+    "files": [
+     {
+      "title": "Async programming (slides)",
+      "url": "https://docs.google.com/presentation/d/1FtbmN6hCYIps_qZ4qPA4DarNkoUFCqzQf-c-pTHC27s/edit"
+     },
+     {
+      "title": "SyncAsyncProj.zip (~87 MB)",
+      "url": "https://drive.google.com/file/d/1syjUfQaUIPsJhS9WjKXYutB5M1F0jI86/view"
+     }
+    ],
+    "topics": [
+     "CPU, cores, processes, threads",
+     "Main thread & UI thread-safety",
+     "async/await with UniTask",
+     "CancellationToken"
+    ],
+    "homework": "Questions 1–9 on threads and sync vs async. In SyncAsyncProj: Wikipedia random-article buttons (sync, async, and sync wrapped to run async). HW10: LoadingScreen.cs – slider progress, await a list of file loaders, button text 'processing…' then 'done'. HW11: add a CancellationToken – clicking again cancels all loads and shows 'cancelled'.",
+    "bonus": [
+     {
+      "title": "UniTask",
+      "url": "https://github.com/Cysharp/UniTask"
+     },
+     {
+      "title": "C# docs: async/await",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/"
+     }
+    ]
+   },
+   {
+    "id": "X12",
+    "title": "Data structures, time complexity, optimization",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/13rEB96Tl8ZiKsCmwpByPNO63-6hB4C5j",
+    "files": [
+     {
+      "title": "Time complexity, algorithms & data structures (slides)",
+      "url": "https://docs.google.com/presentation/d/1P7cw3OhHZ2hWf9cRPzhBPK42lmvFZeHUljxgj-hnNeY/edit"
+     }
+    ],
+    "topics": [
+     "Big O",
+     "Queue, Stack, Dictionary",
+     "IEnumerable & yield",
+     "Generics"
+    ],
+    "homework": "Dungeon crawler: count unvisited rooms by type – first O(n), then O(1). Reverse a queue without extra structures; a queue from two stacks; [extra] a generic queue with time-based eviction; [hard] N×M TicTacToe with an O(1) win/tie check.",
+    "bonus": [
+     {
+      "title": "LeetCode",
+      "url": "https://leetcode.com"
+     }
+    ]
+   },
+   {
+    "id": "X13",
+    "title": "MVC intro",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1Ae8nCU79WNUSCO6-_tEqCkkTdDosZTQ0",
+    "files": [
+     {
+      "title": "MVC (slides)",
+      "url": "https://docs.google.com/presentation/d/1hUl-m7dv21JrVbH7vOWCTEiayQjviad1PV_xy2cW_ic/edit"
+     },
+     {
+      "title": "XOMVC.zip",
+      "url": "https://drive.google.com/file/d/1Nx8v71IT-lC30JM14ZfnFPIRJZSlyM6Z/view"
+     }
+    ],
+    "homework": "Turn your dungeon crawler into MVC. Main only calls StartEventLoop(); only Views write to the Console; only Controllers read input; controllers don't touch models they don't own. A working dirty solution beats none."
+   },
+   {
+    "id": "X14",
+    "title": "Design patterns 2: Events",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1-HOZ25X8xyNBOLpWVoaHGdO1zPtgIfeZ",
+    "files": [
+     {
+      "title": "Events (slides)",
+      "url": "https://docs.google.com/presentation/d/1avy0yOW5VjjRhkIREgXhBwryRNHQrZERh2oegJ0qJu0/edit"
+     }
+    ],
+    "homework": "Enemies sometimes drop loot (shield, power, heal, max-health, key). A singleton LootSystem publishes a 'loot granted' event when an enemy dies. Add a DoorRoom locked until a key is found. Player and DoorRooms subscribe to LootSystem."
+   },
+   {
+    "id": "X15",
+    "title": "MVC refresher",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1bDKCGHHfY0NtYnTWgPo88q_x97P-9OZM",
+    "files": [
+     {
+      "title": "MVC refresher (slides)",
+      "url": "https://docs.google.com/presentation/d/1h1eTbUmu9u7CFgFX0Y0Agq2vkzCNpqg08gb-PvH0qBM/edit"
+     }
+    ],
+    "bonus": [
+     {
+      "title": "Example Unity MVC: avivost/TicTacToe",
+      "url": "https://github.com/avivost/TicTacToe"
+     }
+    ]
+   },
+   {
+    "id": "X16",
+    "title": "Unit tests",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1CQh-6bgUd2-EvCwINbxiFNpprOGn8qW9",
+    "files": [
+     {
+      "title": "Unit testing (slides)",
+      "url": "https://docs.google.com/presentation/d/1Z6BXf2YzH6kRDFH4-xtm-n1lHeXF0lG_llBenjqsSaY/edit"
+     }
+    ],
+    "homework": "TicTacToe tests: every win condition (vertical, horizontal, diagonal); X and O win when they should; turns alternate X→O→X. [Extra hard] auto-stop when only a tie is possible."
+   },
+   {
+    "id": "X17",
+    "title": "GC, heap, stack, memory & profiler",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1Oj8cQj9Qvt8d0OKEfralt8A3BmeGTAlI",
+    "files": [
+     {
+      "title": "Optimizations (slides)",
+      "url": "https://docs.google.com/presentation/d/1RLyTy-2_AzjoDeWYAI2fbbj_pV8ZPNMiB8ZNUpYlCB0/edit"
+     }
+    ],
+    "homework": "With AI autocomplete off: input box + button – print all Fibonacci numbers up to the entered index. Set TicTacToe to 1000×1000, profile what's slowest and improve it."
+   },
+   {
+    "id": "X18",
+    "title": "Interview prep",
+    "upcoming": true,
+    "folder": "https://drive.google.com/drive/folders/1hm11LiM6SVMwgkmTWO6iQFXY3ZMpcl--",
+    "files": [
+     {
+      "title": "Optimization, algorithms & interview prep (slides)",
+      "url": "https://docs.google.com/presentation/d/1lcQCXx-G3OQlazkLNXWywIezsX5hOIyfit8SpTwRlvk/edit"
+     }
+    ]
+   }
+  ],
+  "note": "Recordings follow the Drive lesson order (not the planned schedule names). Upcoming lessons are listed in Drive order; dates are announced in class."
+ }
+}

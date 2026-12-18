@@ -1,0 +1,30 @@
+{"chapters":[
+{"t":"00:11:00","title":"Pre-class chatter","note":"Participants join; the automatic transcription of this session is heavily garbled (Hebrew rendered as pseudo-English)."},
+{"t":"00:16:27","title":"GameObjects, components and scripts","note":"Recap of how GameObjects relate to components and scripts in Unity, including the Console and Renderer components."},
+{"t":"00:24:03","title":"MonoBehaviour and creating objects","note":"Creating an empty GameObject or a 3D cube/ball and attaching behaviour via MonoBehaviour scripts."},
+{"t":"00:27:03","title":"References and the garbage collector","note":"Holding a reference such as 'public GameObject cube', the garbage collector, and CPU vs GPU cost trade-offs."},
+{"t":"00:32:22","title":"OOP concepts and access modifiers","note":"Introduction to polymorphism, abstraction and interfaces, plus public vs private class/member access modifiers."},
+{"t":"00:41:13","title":"Inheritance demo: Employee and Manager","note":"Live coding of an Employee class and a Manager subclass, including an 'inconsistent accessibility' compiler error."},
+{"t":"00:56:25","title":"Abstract classes: Human","note":"Creating an abstract Human class (name, salary fields) that Employee inherits, and implementing its abstract members."},
+{"t":"01:04:15","title":"Single inheritance limit","note":"C# 'cannot have multiple base classes' error when combining Human and MonoBehaviour."},
+{"t":"01:06:27","title":"virtual / override and base","note":"Declaring a public virtual void method and overriding it in a subclass, calling base."},
+{"t":"01:12:33","title":"Composition over inheritance and interfaces","note":"Composition over inheritance, then interfaces vs abstract classes with Unity examples like IDragHandler and IPointerClickHandler."},
+{"t":"01:21:28","title":"Video: what a game producer does","note":"Played video explaining the producer role as facilitator, the 'Supreme Court' veto model, and cutting features to ship."},
+{"t":"01:31:53","title":"Midterm brief: 2D platformer","note":"Brief: create an innovative 2D platformer in teams of 2-4, with a GDD, concept and reference art."},
+{"t":"01:45:39","title":"GitHub Desktop setup","note":"Installing GitHub Desktop and creating, publishing and cloning a repository."}
+],
+"summary":[
+"Note: the automatic transcript of this lesson is very poor (spoken Hebrew was transcribed as mostly nonsensical pseudo-English), so this summary reflects only the terms and fragments that are recognizable.",
+"The lesson opened by revisiting Unity fundamentals: GameObjects, the components attached to them (e.g. renderers), and scripts as components. The lecturer (Lydia Dover) demonstrated creating an empty GameObject or a 3D cube/ball and attaching MonoBehaviour behaviour, and discussed keeping a reference to another object (e.g. 'public GameObject cube'). The garbage collector and CPU vs GPU costs were mentioned in the context of trade-offs.",
+"The main topic was object-oriented programming in C#. Concepts named include polymorphism, abstraction, interfaces and access modifiers (public vs private). A live example built an Employee class and a Manager class deriving from it; a compiler error 'inconsistent accessibility: base class Employee is less accessible than class Manager' was shown and explained, and employees were instantiated in a script.",
+"Abstract classes were introduced with an abstract Human class holding common fields (public string name, public float salary were mentioned) that Employee inherits. The error 'Employee does not implement inherited abstract member' was shown, along with the IDE quick-fix 'implement abstract class'.",
+"Trying to inherit from both Human and MonoBehaviour produced the C# error 'cannot have multiple base classes', illustrating that C# supports only single class inheritance.",
+"Virtual methods were then shown: a 'public virtual void' method in the base class overridden with 'override void' in a subclass (the 'base' keyword was also mentioned). The principle 'composition over inheritance' was raised.",
+"Interfaces were contrasted with abstract classes; Unity examples like IDragHandler / drag-and-drop handlers and IPointerClickHandler were mentioned as interfaces a class can implement.",
+"A video about the role of the game producer was played: being a producer means being a manager and facilitator rather than a boss; producers should trust specialists, act like a 'Supreme Court' that can veto decisions endangering the project, stay emotionally invested in shipping rather than in the product, be willing to cut ('redline') favourite features, and use phrases like 'I'll look into that'.",
+"The midterm project brief was presented: create an innovative 2D platformer, in teams of two to four students, using any assets. Teams need a game concept, what sets the game apart, concept/reference art and a GDD (game design document); mentions of MaxHP/current HP and collectibles appeared as example design elements.",
+"Finally, the class installed GitHub Desktop (Windows install shown) and walked through creating a repository, publishing it and cloning a project, as preparation for team collaboration."
+],
+"homework":"Midterm brief: in teams of 2-4, design and build an innovative 2D platformer (concept, reference/concept art, GDD). Set up GitHub Desktop and a team repository. Exact deadlines are not legible in the transcript.",
+"resources":["Unity","GitHub Desktop","GitHub","Video on the role of the game producer"],
+"key_terms":["GameObject","Component","MonoBehaviour","reference","garbage collector","access modifier","public","private","inheritance","abstract class","virtual","override","base","polymorphism","abstraction","interface","IPointerClickHandler","IDragHandler","composition over inheritance","producer","GDD","2D platformer","GitHub Desktop","repository","clone"]}

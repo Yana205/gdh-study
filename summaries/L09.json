@@ -1,0 +1,127 @@
+{
+ "chapters": [
+  {
+   "t": "00:37:54",
+   "title": "Opening",
+   "note": "Lydia announces more project presentations (five groups) and, time permitting, collections and loops."
+  },
+  {
+   "t": "00:38:58",
+   "title": "Project: Zip to Space (Space Girls)",
+   "note": "Top-down maze about three alien-cats escaping evil scientists, with character switching and pixel art."
+  },
+  {
+   "t": "00:50:14",
+   "title": "Feedback: Zip to Space",
+   "note": "Praise for intro, narrative, placeholders and enemy pathfinding; asks for clearer indication of which small alien to use."
+  },
+  {
+   "t": "00:54:16",
+   "title": "Project: Autumn Soul (Lo-fi Girls)",
+   "note": "Chill platformer where a witch shape-shifts (costing mana) to defeat enemies and collect potion ingredients."
+  },
+  {
+   "t": "00:59:35",
+   "title": "Feedback: Autumn Soul",
+   "note": "Praise for juicy animation, squash and stretch, sound and parallax; asks for clearer hint of which form beats which enemy."
+  },
+  {
+   "t": "01:02:57",
+   "title": "Project: Common Ground",
+   "note": "Israeli apartment-building game with grandma, hipster and baby characters, traps and collectible notes."
+  },
+  {
+   "t": "01:10:22",
+   "title": "Feedback: Common Ground",
+   "note": "Notes mechanic and character abilities work well; minor bounding-box issue and suggestions for juice."
+  },
+  {
+   "t": "01:14:16",
+   "title": "Collections intro: List",
+   "note": "Storing groups of same-type items; List<T> syntax, Add, and dragging objects into a list in the Inspector."
+  },
+  {
+   "t": "01:19:58",
+   "title": "Arrays vs Lists",
+   "note": "Arrays have fixed size and are cheaper; lists are dynamic (Add/Remove at runtime)."
+  },
+  {
+   "t": "01:23:05",
+   "title": "foreach loop",
+   "note": "Checking whether all enemies are dead by iterating the list and returning early."
+  },
+  {
+   "t": "01:27:21",
+   "title": "Q&A: when to use arrays",
+   "note": "Examples: save files and hidden-object games with a known fixed number of items."
+  },
+  {
+   "t": "01:30:30",
+   "title": "while loop and its dangers",
+   "note": "while is the base of all loops; missing stop conditions cause infinite loops and freezes."
+  },
+  {
+   "t": "01:34:35",
+   "title": "for loop",
+   "note": "Built-in index variable running up to list Count."
+  },
+  {
+   "t": "01:36:15",
+   "title": "2D lists and arrays",
+   "note": "Lists of lists and [,] arrays; indexing from zero, center cell is [1,1]."
+  },
+  {
+   "t": "01:38:22",
+   "title": "Homework: Tic-Tac-Toe",
+   "note": "Build a local 3x3 tic-tac-toe with buttons, optional random AI or Minimax."
+  },
+  {
+   "t": "01:42:24",
+   "title": "Q&A: nested loops, autocomplete, Git",
+   "note": "Nested for over 2D board, Copilot autocomplete in VS Code, use Git to recover work."
+  }
+ ],
+ "summary": [
+  "The session opened with the continuation of midterm project presentations. Lydia said five groups were scheduled and that, if time allowed, the class would move on to collections and loops.",
+  "Space Girls (Nastia, Or, Shachar) presented 'Zip to Space', a top-down maze where three alien-cats (Zip the electrician, Zap the small leader who fits through narrow places, and a big strong one who moves heavy objects) escape scientists after their spaceship crashed in a corn field and must collect spaceship parts. They used ClickUp with small tasks and a whiteboard for the GDD, drew inspiration from games like Stardew Valley, and showed pixel-art animation sheets, a story intro and scientists with detection ranges that send the player back to the start. Lydia praised the narrative, the smart use of placeholders so the vision is clear, the level design and the enemy pathfinding, and suggested making it clearer when to use each of the two small aliens; she also mentioned setting the pixel-art filter so sprites aren't blurry.",
+  "Lo-fi Girls presented 'Autumn Soul', a chill platformer about a witch whose potion ingredients turned into enemies; she shape-shifts (each shift costs 3 mana, leaves restore 1) to defeat matching enemies and collect ingredients, winning at the cabin and losing when mana runs out. The team used Notion, assets from itch.io, and referenced the game-loop concept taught in mentoring, plus Trick or Treat and Ori. Lydia praised the polished, juicy animations with squash and stretch, sound effects and parallax, and the level design that forces players to think, but wanted clearer indication or a tutorial explaining which form defeats which enemy.",
+  "Common Ground (Shir, Tamar, Michal) presented a game set in an Israeli apartment building during an urban-renewal vote: a grandma with a shopping cart breaks boxes, a hipster throws vinyl records and jumps, and a baby dashes; traps include falling plants, boxes and a pigeon, and collectible notes tell the building's story. Controls: arrows, Tab to switch characters, E for abilities, Space to jump. Lydia found it funny and said the notes mechanic and the character-to-ability mapping worked very well, pointing out a bounding-box shrink during the throw animation and suggesting juice like showing the pigeon fly in. Two other groups were not ready and will present later.",
+  "In the technical part Lydia introduced collections, recalling the cookie-jar analogy for containers. She focused on List and array. A List is declared as List<Type> name, items are added with Add, and in Unity a public list is shown in the Inspector, where you can drag many objects at once; lists of custom classes show their serialized fields and lists of lists are possible.",
+  "Arrays are declared Type[] name and look the same in the Inspector, but their size is fixed: you cannot Add at runtime. A common list use case is tracking spawned enemies: Add on Instantiate, Remove on death, and show victory when the list is empty. Arrays are cheaper and more predictable for optimization and can intentionally limit size; for the scale of games in the course lists will usually be fine. In Q&A she gave examples for arrays: saving a friends list to a save file (convert list to array and back) and hidden-object games with a fixed number of items, where each element can hold an isFound/isDead flag.",
+  "Loops: foreach reads like English ('for each enemy in enemies') and was used in a method that returns false as soon as any enemy has HP above zero and returns true after the loop. var is a shortcut that infers the type. while is the 'mother' of all loops and the most dangerous: a condition that never becomes false (e.g. count > -1) runs forever, freezes the game and can produce errors like stack overflow; foreach always ends because it is bounded by the collection. The for loop is in between: it has a built-in index i that runs while i < enemies.Count and increments each iteration.",
+  "Two-dimensional collections: a list of lists or a 2D array (Type[,]) can represent a grid; indexing starts at zero, so in a 3x3 board the middle cell is [1,1]. A nested for loop iterates rows in the outer loop and columns in the inner one. To check a win you can loop over a row and compare each cell to the first cell in that row.",
+  "Homework: build a local Tic-Tac-Toe on a 3x3 board that stops when X or O wins, using Button components to capture clicks and changing the button text to X or O from code (guides are in the Drive folder). Advanced: play against the computer choosing randomly; super-advanced: implement the Minimax algorithm so the computer can't be beaten. The in-class exercise was skipped for lack of time.",
+  "After class Q&A: the autocomplete Lydia uses is a Copilot feature in Visual Studio Code that seems to learn from her code; she doesn't know how to turn it off. On Unity recovery-file prompts she strongly recommended always working with Git, even alone, so you can discard changes or check out an earlier commit. Next week is with another lecturer and Lydia returns in two weeks."
+ ],
+ "homework": "Build a local 3x3 Tic-Tac-Toe in Unity that stops when X or O wins, using Button components and changing button text from code (instructions in the Drive folder). Optional: computer opponent with random moves; advanced: Minimax algorithm.",
+ "resources": [
+  "ClickUp",
+  "Notion",
+  "itch.io assets",
+  "Unity Button component guide (Drive folder)",
+  "Visual Studio Code with Copilot",
+  "Git",
+  "Minimax algorithm"
+ ],
+ "key_terms": [
+  "List<T>",
+  "array",
+  "Add / Remove",
+  "Count",
+  "foreach",
+  "var",
+  "while loop",
+  "infinite loop",
+  "stack overflow",
+  "for loop",
+  "2D array",
+  "nested loops",
+  "zero-based index",
+  "Instantiate",
+  "Inspector serialization",
+  "Minimax",
+  "squash and stretch",
+  "placeholders",
+  "game loop"
+ ]
+}
