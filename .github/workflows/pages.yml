@@ -33,7 +33,7 @@ jobs:
           json.dump(ids, open('summaries/index.json', 'w'))
           print('ok', len(ids), 'lessons with notes')
           EOF
-          mkdir _site && cp -r index.html styles.css app.js assets data summaries transcripts _site/
+          mkdir _site && cp -r index.html styles.css app.js assets data files summaries transcripts _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

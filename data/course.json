@@ -662,8 +662,11 @@
     }
    ],
    "rules": [
-    "Course policy: no AI use for the extended course homework.",
-    "The precourse assignment is submitted twice: once, then again after review."
+    "The precourse assignment is submitted twice: once, then again after review.",
+    "Homework numbering starts at task 2 – the course started late, so there is no task 1.",
+    "Submitting through Git is part of the assignment: set up Git first, not last. No pull request needed – just push your own branch.",
+    "Feedback comes back as comments at the top of your files in Git – pull your branch to see them.",
+    "Staff ask not to solve homework with an AI chat; book a practice session with the extended TA instead (WhatsApp or Discord)."
    ],
    "resources": [
     {
@@ -685,6 +688,14 @@
     {
      "title": "Unity Manual",
      "url": "https://docs.unity3d.com/Manual/index.html"
+    },
+    {
+     "title": "Code Monkey (YouTube)",
+     "url": "https://www.youtube.com/@CodeMonkeyUnity"
+    },
+    {
+     "title": "git-amend (YouTube)",
+     "url": "https://www.youtube.com/@git-amend"
     }
    ]
   },
@@ -813,13 +824,19 @@
      }
     ],
     "date": "2026-11-22",
-    "recording": "https://us06web.zoom.us/rec/share/VE9jm26x1RN51_Q4-aPIPNNSRxiRlenA0FyeKJFdsYZXPDZK8jUfAMxJunPtmYv_.JqCbM28lcRzOyQ1D"
+    "recording": "https://us06web.zoom.us/rec/share/VE9jm26x1RN51_Q4-aPIPNNSRxiRlenA0FyeKJFdsYZXPDZK8jUfAMxJunPtmYv_.JqCbM28lcRzOyQ1D",
+    "due": "2026-12-06 23:59",
+    "group": [
+     "Assignment posted 23/11 (Mario Pizza slides).",
+     "Expected: one .cs file with a Main method, one method per part of the task, plus any helper methods. Main calls each part in order – an easy way to choose which part runs is strongly recommended.",
+     "A plain C# console project is enough – no Unity needed.",
+     "Deadline was Sunday 6/12, extended from 19:00 to midnight. No late submissions."
+    ]
    },
    {
     "id": "E2",
     "title": "Classes, scope & encapsulation",
     "folder": "https://drive.google.com/drive/folders/1UVbA0Pf9kC7mF51nCRMC_A25sl94Zy3L",
-    "hwFolder": "HW03_Classes/",
     "files": [
      {
       "title": "Classes part 1 (slides)",
@@ -832,6 +849,10 @@
      {
       "title": "MarioPizza solution",
       "url": "https://drive.google.com/drive/folders/1eBQFyV-klco4CFQhBFmqh6lK4prKIotu"
+     },
+     {
+      "title": "Lesson code 29/11 (.cs)",
+      "url": "files/extended/E2-lesson-code-29-11.cs"
      }
     ],
     "topics": [
@@ -841,7 +862,6 @@
      "Access modifiers",
      "Properties & backing fields"
     ],
-    "homework": "Redo the Pizza exercise with classes: Order (add/remove pizzas, different prints – price/no price, goomba/no goomba, gamer sunday), Pizza (add/remove topping, per-pizza price), Topping (name and price).",
     "bonus": [
      {
       "title": "C# docs: Classes",
@@ -853,7 +873,13 @@
      }
     ],
     "date": "2026-11-29",
-    "recording": "https://us06web.zoom.us/rec/share/mf0uKNhDfII_4hUQukaF8R_luOjM_QTgasafIDtHABEUyDtV4BDeEWvaUJwy8CVj.NLEFtNTorfaMMvOo"
+    "recording": "https://us06web.zoom.us/rec/share/mf0uKNhDfII_4hUQukaF8R_luOjM_QTgasafIDtHABEUyDtV4BDeEWvaUJwy8CVj.NLEFtNTorfaMMvOo",
+    "slidesHomework": "Redo the Pizza exercise with classes: Order (add/remove pizzas, different prints – price/no price, goomba/no goomba, gamer sunday), Pizza (add/remove topping, per-pizza price), Topping (name and price).",
+    "homework": null,
+    "group": [
+     "Emil shared the code written in class (Pizza and PizzaTopping classes) – linked above.",
+     "No new homework: Mario Pizza (task 2) was still due 6/12."
+    ]
    },
    {
     "id": "E3",
@@ -872,6 +898,10 @@
      {
       "title": "Git videos",
       "url": "https://drive.google.com/drive/folders/1YBA6J6Sir4-9roLpOfw8Q7nA93fZ61r9"
+     },
+     {
+      "title": "Lesson code 9/12 (.cs)",
+      "url": "files/extended/E3-lesson-code-09-12.cs"
      }
     ],
     "topics": [
@@ -881,7 +911,7 @@
      "Interfaces (IDamageable)",
      "DRY, single responsibility, open-closed"
     ],
-    "homework": "Dungeon Crawler: add Treasure Room (gives shields or XP) and Training Room (increases power). Add 3 monsters (state resets on death): Rage (damage +X after each attack), Shielded (starts with X shields), Elite (comes back X times, like boss phases). A shield absorbs one attack.",
+    "homework": "Mario Pizza again – this time with classes. The solution must include and use: an Order class – handles orders: the pizzas in the order, adding and cancelling pizzas, and printing the order in all its different variations; a Pizza class – handles toppings: adding and removing toppings, and calculating the price of that specific pizza; a Topping class – with a name and a price. The goal is to practise classes on a case you already know before using them in harder cases. Submit the same way, through Git.",
     "bonus": [
      {
       "title": "C# docs: Inheritance",
@@ -889,7 +919,16 @@
      }
     ],
     "date": "2026-12-09",
-    "recording": "https://us06web.zoom.us/rec/share/QaGrGE5lNJlBWFWvqchpO91R_P3A92hJpmjI024T2mEz02vmOMxTbMJ95q3jRcj1.T8NUpnbxhdZJtLfR"
+    "recording": "https://us06web.zoom.us/rec/share/QaGrGE5lNJlBWFWvqchpO91R_P3A92hJpmjI024T2mEz02vmOMxTbMJ95q3jRcj1.T8NUpnbxhdZJtLfR",
+    "slidesHomework": "Dungeon Crawler: add Treasure Room (gives shields or XP) and Training Room (increases power). Add 3 monsters (state resets on death): Rage (damage +X after each attack), Shielded (starts with X shields), Elite (comes back X times, like boss phases). A shield absorbs one attack.",
+    "due": "2026-12-20",
+    "group": [
+     "This lesson moved once from Sunday 6/12 to Wednesday 9/12 (no Base lesson that week).",
+     "It opened with 30 minutes of Git, because the group had less Git experience than expected.",
+     "Homework posted 10/12 by Emil, due Sunday 20/12 (translated from his Hebrew message).",
+     "Feedback on Mario Pizza (task 2) was pushed 12/12 as comments at the top of your files – pull your branch to read it.",
+     "Next lesson: Emil goes over a solution to the first (no-classes) Pizza exercise."
+    ]
    },
    {
     "id": "E4",
@@ -901,6 +940,18 @@
      {
       "title": "Hello Unity (slides)",
       "url": "https://docs.google.com/presentation/d/1oJ67XxGGIuDx8L3E4u8Xy6-KHCkRgzAQ-FMk-QN0yVQ/edit"
+     },
+     {
+      "title": "TestBehaviour.cs",
+      "url": "files/extended/E4-TestBehaviour.cs"
+     },
+     {
+      "title": "ObservingItem.cs",
+      "url": "files/extended/E4-ObservingItem.cs"
+     },
+     {
+      "title": "ObserverPattern.cs",
+      "url": "files/extended/E4-ObserverPattern.cs"
      }
     ],
     "topics": [
@@ -910,14 +961,18 @@
      "Order of execution (Awake/Start/Update)",
      "UI Button OnClick"
     ],
-    "homework": "Class exercise: a script that increments and logs a counter when its Button is clicked. Put it on a second button so each has its own counter, then add one counter shared by both (instance vs class level).",
     "bonus": [
      {
       "title": "Unity: Order of execution",
       "url": "https://docs.unity3d.com/Manual/execution-order.html"
      }
     ],
-    "hwFolder": "HW03_Classes/"
+    "slidesHomework": "Class exercise: a script that increments and logs a counter when its Button is clicked. Put it on a second button so each has its own counter, then add one counter shared by both (instance vs class level).",
+    "homework": null,
+    "group": [
+     "Emil shared the Unity Observer example from class (3 files, linked above).",
+     "No new homework – Pizza with classes (from 9/12) is due Sunday 20/12."
+    ]
    },
    {
     "id": "X04",

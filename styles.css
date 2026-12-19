@@ -169,3 +169,6 @@ pre { margin: 4px 0 0; background: #201a1e; color: #fbe9f3; border-radius: 10px;
   .links { column-gap: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Notes copied from the course WhatsApp group (staff messages only) */
+.group { margin: 0; padding-left: 18px; display: grid; gap: 4px; }

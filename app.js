@@ -87,12 +87,16 @@ function card(w, nextId, course) {
   const pill = (key, cls, label) => `<button type="button" class="pill ${cls}" data-fold="${w.id}-${key}" aria-expanded="false" aria-controls="f-${w.id}-${key}">${label}${icon('caret')}</button>`;
   const pills = [];
 
-  if (hasHw) {
-    pills.push(pill('hw', 'is-hw', `${icon('task')}Homework`));
-    const submit = course === 'extended' ? submitBlock(w) : (w.submit ? `<h4>How to submit</h4><p>${esc(w.submit)}</p>` : '');
+  if (hasHw || w.group || w.slidesHomework) {
+    const due = w.due ? ` · due ${new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(w.due.slice(0, 10) + 'T00:00:00Z'))}` : '';
+    pills.push(pill('hw', 'is-hw', `${icon('task')}${hasHw ? 'Homework' : 'Group notes'}${due}`));
+    const submit = !w.homework ? '' : course === 'extended' ? submitBlock(w) : (w.submit ? `<h4>How to submit</h4><p>${esc(w.submit)}</p>` : '');
+    const source = 'slidesHomework' in w ? 'from the WhatsApp group' : 'from the slides';
     folds.push(`<div class="fold" id="f-${w.id}-hw" hidden>
-      ${w.homework ? `<div class="hw-box"><h4>Assignment · from the slides</h4><p>${esc(w.homework)}</p></div>` : ''}
+      ${w.homework ? `<div class="hw-box"><h4>Assignment · ${source}${w.due ? ` · due ${esc(w.due)}` : ''}</h4><p>${esc(w.homework)}</p></div>` : ''}
+      ${w.group ? `<div><h4>From the WhatsApp group</h4><ul class="group">${w.group.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></div>` : ''}
       ${said ? `<div><h4>Said in the recording</h4><p class="said">${esc(said)}</p></div>` : ''}
+      ${w.slidesHomework ? `<div><h4>In the slides (not assigned as homework)</h4><p class="muted">${esc(w.slidesHomework)}</p></div>` : ''}
       ${submit}
     </div>`);
   }
